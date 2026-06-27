@@ -7,6 +7,7 @@
 // Build & run:
 //   clang++ tests.cpp find_indices.cpp pattern_match.cpp -o tests && ./tests
 
+// Additional comment for the Git Workflow Practice requirement
 #include <cassert>
 #include <iostream>
 #include <vector>
